@@ -1,0 +1,331 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   whyachat Noir (tema default): hitam pekat dengan cahaya putih
+   ============================================================ */
+:root,
+[data-theme="whyachat"] {
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #080808;
+  --card-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #000000;
+  --muted: #141414;
+  --muted-foreground: #9a9a9f;
+  --border: #242424;
+  --accent: #1a1a1a;
+  --accent-foreground: #ffffff;
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --glow: rgba(255, 255, 255, 0.45);
+  --radius: 0.875rem;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* WhatsApp Dark (tema lama, tetap bisa dipilih) */
+[data-theme="whatsapp-dark"] {
+  --background: #0b141a;
+  --foreground: #e9edef;
+  --card: #111b21;
+  --card-foreground: #e9edef;
+  --primary: #00a884;
+  --primary-foreground: #ffffff;
+  --muted: #202c33;
+  --muted-foreground: #8696a0;
+  --border: #2a3942;
+  --accent: #182229;
+  --accent-foreground: #e9edef;
+  --success: #00a884;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --radius: 0.75rem;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* ============================================================
+   iOS Dark & iOS Light: warna sistem iOS, sudut lebih membulat
+   ============================================================ */
+[data-theme="ios-dark"] {
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #1c1c1e;
+  --card-foreground: #ffffff;
+  --primary: #0a84ff;
+  --primary-foreground: #ffffff;
+  --muted: #2c2c2e;
+  --muted-foreground: #8e8e93;
+  --border: #38383a;
+  --accent: #2c2c2e;
+  --accent-foreground: #ffffff;
+  --success: #30d158;
+  --warning: #ff9f0a;
+  --danger: #ff453a;
+  --glow: rgba(10, 132, 255, 0.35);
+  --radius: 1rem;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+}
+
+[data-theme="ios-light"] {
+  --background: #f2f2f7;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --primary: #007aff;
+  --primary-foreground: #ffffff;
+  --muted: #e5e5ea;
+  --muted-foreground: #8e8e93;
+  --border: #c6c6c8;
+  --accent: #e5e5ea;
+  --accent-foreground: #000000;
+  --success: #34c759;
+  --warning: #ff9500;
+  --danger: #ff3b30;
+  --glow: rgba(0, 122, 255, 0.25);
+  --radius: 1rem;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+}
+
+/* iOS: sentuhan tombol seperti iPhone */
+[data-theme^="ios"] button:active,
+[data-theme^="ios"] a:active {
+  transform: scale(0.97);
+  opacity: 0.85;
+}
+
+[data-theme^="ios"] header {
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+
+/* Liquid Glass Theme */
+[data-theme="liquid-glass"] {
+  --background: #0a0a0f;
+  --foreground: #f0f0f5;
+  --card: rgba(255, 255, 255, 0.05);
+  --card-foreground: #f0f0f5;
+  --primary: #a78bfa;
+  --primary-foreground: #0a0a0f;
+  --muted: rgba(255, 255, 255, 0.08);
+  --muted-foreground: #a1a1aa;
+  --border: rgba(255, 255, 255, 0.12);
+  --accent: rgba(167, 139, 250, 0.15);
+  --accent-foreground: #f0f0f5;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #f87171;
+}
+
+/* Material You */
+[data-theme="material-you"] {
+  --background: #1c1b1f;
+  --foreground: #e6e1e5;
+  --card: #2b2930;
+  --card-foreground: #e6e1e5;
+  --primary: #d0bcff;
+  --primary-foreground: #381e72;
+  --muted: #2b2930;
+  --muted-foreground: #cac4d0;
+  --border: #49454f;
+  --accent: #4a4458;
+  --accent-foreground: #e6e1e5;
+  --success: #4ade80;
+  --warning: #facc15;
+  --danger: #f87171;
+}
+
+/* OLED Pure Black */
+[data-theme="oled-black"] {
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #0a0a0a;
+  --card-foreground: #ffffff;
+  --primary: #25d366;
+  --primary-foreground: #000000;
+  --muted: #111111;
+  --muted-foreground: #888888;
+  --border: #1a1a1a;
+  --accent: #111111;
+  --accent-foreground: #ffffff;
+}
+
+/* Neon Cyber */
+[data-theme="neon-cyber"] {
+  --background: #0d0221;
+  --foreground: #e0e0ff;
+  --card: #1a0a3e;
+  --card-foreground: #e0e0ff;
+  --primary: #00f5ff;
+  --primary-foreground: #0d0221;
+  --muted: #2a1a5e;
+  --muted-foreground: #a0a0c0;
+  --border: #3a2a7e;
+  --accent: #2a1a5e;
+  --accent-foreground: #e0e0ff;
+  --success: #00ff9f;
+  --warning: #ff00aa;
+  --danger: #ff0055;
+}
+
+/* Light Classic */
+[data-theme="whatsapp-light"] {
+  --background: #f0f2f5;
+  --foreground: #111b21;
+  --card: #ffffff;
+  --card-foreground: #111b21;
+  --primary: #00a884;
+  --primary-foreground: #ffffff;
+  --muted: #e9edef;
+  --muted-foreground: #667781;
+  --border: #d1d7db;
+  --accent: #f0f2f5;
+  --accent-foreground: #111b21;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+}
+
+/* ============================================================
+   whyachat Noir: cahaya putih & animasi
+   ============================================================ */
+@keyframes wa-breathe {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+@keyframes wa-rise {
+  from { opacity: 0; transform: translateY(10px) scale(0.99); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes wa-pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+  50% { box-shadow: 0 0 18px 2px rgba(255, 255, 255, 0.35); }
+}
+
+/* Cahaya lembut di bagian atas layar */
+html[data-theme="whyachat"] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(ellipse 70% 45% at 50% -5%, rgba(255, 255, 255, 0.16), transparent 70%);
+  animation: wa-breathe 7s ease-in-out infinite;
+}
+
+[data-theme="whyachat"] .bg-primary {
+  box-shadow: 0 0 22px -4px var(--glow);
+}
+
+[data-theme="whyachat"] input:focus {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35), 0 0 24px -6px var(--glow);
+}
+
+[data-theme="whyachat"] .wa-glow-card {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06), 0 0 40px -12px rgba(255, 255, 255, 0.25);
+}
+
+[data-theme="whyachat"] .wa-pulse {
+  animation: wa-pulse-glow 2.4s ease-in-out infinite;
+}
+
+/* Animasi masuk untuk kartu */
+.wa-rise {
+  animation: wa-rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Glass effect utility */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Safe area for mobile */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--muted);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground);
+}
+
+/* ===== Animasi whyachat ===== */
+@keyframes wa-msg-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+.wa-msg { animation: wa-msg-in 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+@keyframes wa-page-in {
+  from { opacity: 0; transform: translateX(14px); }
+  to { opacity: 1; transform: none; }
+}
+.wa-page { animation: wa-page-in 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+@keyframes wa-fade { from { opacity: 0; } to { opacity: 1; } }
+.wa-fade { animation: wa-fade 0.2s ease-out both; }
+
+@keyframes wa-pop {
+  from { opacity: 0; transform: scale(0.85); }
+  to { opacity: 1; transform: none; }
+}
+.wa-pop { animation: wa-pop 0.18s ease-out both; }
+
+@keyframes wa-toast {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: none; }
+}
+.wa-toast { animation: wa-toast 0.25s ease-out both; }
+
+@keyframes wa-rec { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+.wa-rec { animation: wa-rec 1s ease-in-out infinite; }
+
+@keyframes wa-tile {
+  from { opacity: 0; transform: translateY(14px) scale(0.9); }
+  to { opacity: 1; transform: none; }
+}
+.wa-tile { animation: wa-tile 0.32s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+@keyframes wa-progress { from { width: 0; } to { width: 100%; } }
+.wa-progress { animation: wa-progress 5s linear forwards; }
+
+/* Tombol kirim <-> mikrofon */
+.wa-swap {
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.2s ease;
+}
+.wa-swap-hide { opacity: 0; transform: scale(0.4) rotate(-90deg); pointer-events: none; }
+.wa-swap-show { opacity: 1; transform: none; }
